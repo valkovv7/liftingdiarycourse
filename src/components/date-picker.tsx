@@ -40,7 +40,7 @@ export function DatePicker({ value, onDateChange }: Props) {
     } else {
       const params = new URLSearchParams(searchParams.toString());
       params.set('date', dateStr);
-      router.push(`${pathname}?${params.toString()}`);
+      router.replace(`${pathname}?${params.toString()}`);
     }
   }
 
