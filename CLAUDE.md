@@ -8,6 +8,12 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 - `npm run build` — production build
 - `npm run lint` — run ESLint
 
+## Documentation
+
+**IMPORTANT:** Before generating any code, always consult the relevant documentation file in the `/docs` directory. These files are the source of truth for conventions, component APIs, and patterns used in this project. Currently available:
+
+- `docs/ui.md` — UI component guidelines and patterns
+
 ## Architecture
 
 This is a **Next.js App Router** project bootstrapped with create-next-app. Currently at the initial boilerplate stage — no application logic has been added yet.
