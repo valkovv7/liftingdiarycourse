@@ -78,3 +78,15 @@ export async function getWorkoutsForDate(date: string): Promise<WorkoutWithDetai
 
   return Array.from(workoutMap.values());
 }
+
+export async function createWorkout(data: { name?: string; startedAt: Date }) {
+  const { userId } = await auth();
+  if (!userId) throw new Error('Unauthorized');
+
+  const [workout] = await db
+    .insert(workouts)
+    .values({ ...data, userId })
+    .returning();
+
+  return workout;
+}

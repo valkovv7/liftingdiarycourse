@@ -14,6 +14,8 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 - `docs/ui.md` — UI component guidelines and patterns
 - `docs/data-fetching.md` — data fetching rules: server components only, `/src/data/` helpers, Drizzle ORM, user data isolation
+- `docs/data-mutations.md` — data mutation rules: `/src/data/` helpers, server actions in `actions.ts`, typed params (no FormData), Zod validation
+- `docs/auth.md` — authentication standards: Clerk only, middleware protection, server vs. client imports, never trust client userId
 
 ## Architecture
 
