@@ -1,10 +1,12 @@
 import { Suspense } from 'react';
+import Link from 'next/link';
 
 export const dynamic = 'force-dynamic';
 import { format } from 'date-fns';
 import { DatePicker } from '@/components/date-picker';
 import { WorkoutCard } from '@/components/workout-card';
 import { getWorkoutsForDate } from '@/data/workouts';
+import { buttonVariants } from '@/components/ui/button';
 
 type Props = { searchParams: Promise<{ date?: string }> };
 
@@ -23,9 +25,14 @@ export default async function DashboardPage({ searchParams }: Props) {
       </div>
 
       {workouts.length === 0 ? (
-        <p className="text-center text-muted-foreground py-12">
-          No workouts logged for this day.
-        </p>
+        <div className="flex flex-col items-center gap-4 py-12">
+          <p className="text-center text-muted-foreground">
+            No workouts logged for this day.
+          </p>
+          <Link href={`/dashboard/workout/new?date=${activeDate}`} className={buttonVariants()}>
+            Add new Workout
+          </Link>
+        </div>
       ) : (
         <div className="flex flex-col gap-4">
           {workouts.map((w) => (

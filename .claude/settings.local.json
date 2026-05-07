@@ -6,8 +6,22 @@
       "PowerShell(New-Item *)",
       "Bash(npx shadcn@latest *)",
       "Bash(npm run *)",
-      "Bash(Get-ChildItem *)"
+      "Bash(Get-ChildItem *)",
+      "Bash(git checkout *)",
+      "Bash(git merge *)",
+      "Bash(git stash *)",
+      "Bash(git push *)",
+      "Bash(New-Item -ItemType Directory -Path \"C:\\\\Users\\\\v.valkov\\\\liftingdiarycourse\\\\src\\\\app\\\\dashboard\\\\workout\\\\new\" -Force)",
+      "Bash(Out-Null)",
+      "mcp__neon__list_projects",
+      "mcp__neon__run_sql",
+      "Bash(git add *)",
+      "Bash(git commit *)"
     ]
   },
+  "enableAllProjectMcpServers": true,
+  "enabledMcpjsonServers": [
+    "neon"
+  ],
   "outputStyle": "Learning"
 }
